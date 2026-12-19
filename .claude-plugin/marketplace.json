@@ -4,16 +4,16 @@
     "name": "xujiao77"
   },
   "metadata": {
-    "description": "Evidence-based HCI UI/UX design, heuristic audit, and usability testing skill compatible with Claude Code and OpenAI Codex.",
-    "version": "1.0.0"
+    "description": "Evidence-based HCI UI/UX design, 12 UI animation principles, heuristic audit, and usability testing skill compatible with Claude Code and OpenAI Codex.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "hci-ui-design",
-      "description": "Distilled 9-chapter HCI UI design guidelines, heuristic review checklist, visual/form/navigation/data-viz standards, and DECIDE/SUS evaluation toolkit.",
+      "description": "Distilled 9-chapter HCI UI design guidelines, heuristic review checklist, visual/form/navigation/data-viz standards, 12 UI motion principles & handoff specs, and DECIDE/SUS evaluation toolkit.",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "skills": [
         "./skills/hci-ui-design"
       ]

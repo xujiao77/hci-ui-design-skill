@@ -1,18 +1,20 @@
 ---
 name: hci-ui-design
 description: >
-  Human-Computer Interaction (HCI) UI/UX design, interface review, and usability evaluation guidelines
-  distilled from a complete 9-chapter HCI curriculum (cognition, emotion, conceptual models, design
-  heuristics, visual/form/navigation/data-viz design, prototyping, and DECIDE/SUS testing).
-  Use when designing or coding web/mobile/desktop UIs, auditing interface usability, crafting forms,
-  navigation, error messages, or charts, or planning usability tests (UI界面设计、交互设计规范、可用性评审、表单与导航优化、数据可视化与可用性测试).
+  Human-Computer Interaction (HCI) UI/UX design, interface review, UI motion/animation parameters,
+  and usability evaluation guidelines distilled from a 9-chapter HCI curriculum plus the 12 UI
+  Animation Principles (cognition, emotion, conceptual models, heuristics, Gestalt visual layout,
+  forms/navigation/data-viz, motion timing/easing/handoff, prototyping, and DECIDE/SUS testing).
+  Use when designing or coding web/mobile/desktop UIs, crafting micro-interactions/animations,
+  auditing usability, building forms/navigation/charts, or planning usability tests
+  (UI界面设计、交互设计规范、微动效与动画参数、可用性评审、表单导航优化、数据可视化与可用性测试).
   Do not use for pure backend architecture, database schema design, or non-interactive CLI scripts.
 license: MIT
 compatibility: >
   Compatible with Claude Code, OpenAI Codex, and any Agent Skills-compliant coding agent.
   Pure markdown knowledge & workflow skill; no external runtime dependencies required.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: "xujiao77"
   domain: "hci-ui-ux"
   standard: "agentskills-v1"
@@ -32,6 +34,7 @@ Determine which mode matches the user's request, then read ONLY the needed files
 | Review / critique an existing UI, mockup, screenshot, or frontend code | **Audit Mode** | `references/03-heuristics-and-rules.md`, `assets/ui-review-checklist.md` |
 | Optimize cognitive load, onboarding, error copy, or engagement/gamification | **Cognition & Emotion Mode** | `references/01-cognitive-and-emotional.md` |
 | Design or fix forms, inputs, navigation menus, or data visualizations | **Component Craft Mode** | `references/04-visual-forms-nav-dataviz.md` |
+| Design or specify UI animations, transitions, micro-interactions, or motion handoff | **Motion & Animation Mode** | `references/06-ui-motion-and-animation.md` |
 | Plan usability testing, write user tasks, design questionnaires, or score SUS | **Evaluation Mode** | `references/05-evaluation-and-testing.md`, `assets/sus-evaluation-template.md` |
 
 ---
@@ -86,6 +89,13 @@ Apply these non-negotiable rules in every UI design or code generation task:
 - Use **PET (Persuasion, Emotion, Trust)** and **Gamification** (points, progress, badges, challenges) ethically to support genuine user goals.
 - **Zero Dark Patterns**: Reject manipulative nudges, disguised ads, hidden opt-outs, confirm-shaming, or patronizing/cutesy gimmicks ("Clippy" anti-pattern).
 
+### 6. UI Motion & 12 Animation Principles Guardrails
+- **Timing Rhythm**: `<100ms` (instant color/chart swap) | `100–200ms` (button hover, switches, checkboxes) | **`200–400ms` core range** (modals, drawers, list enter/exit) | `400–700ms` (full-screen transitions) | `>700ms` avoid except brand splash.
+- **Easing Rules**: Linear for color/opacity only. **Enter = `ease-out`** (fast to smooth stop), **Exit = `ease-in`** (accelerate out), **In-screen move = `ease-in-out`**. Prefer **spring physics** (stiffness & damping) for gesture-driven/interruptible motion (drag, pull-to-refresh, swipe); use **keyframes** for deterministic state transitions.
+- **Restraint & Key Parameters**: Overshoot/bounce strictly **`5%–15%`** within `200–400ms`; press scale down to **`95%`**; staggered list items **`30–70ms`** apart with total group duration **`<= 500ms`**; zero flicker, dropped frames, or z-index pass-through (Solid Drawing).
+- **Priority Pyramid**: Start with *Easing + Timing* -> *Anticipation + Staging* (dimmed backdrop, shared-element origin, focal-area toast) -> *Stagger/Overlap* -> apply remaining principles (Arcs, Secondary Action, Exaggeration, Appeal) only where purposeful.
+- **Developer Motion Handoff**: Always specify **Duration**, **Easing curve or Spring params**, **Delay/Stagger**, and **Start/End property values** (plus real-device check & `prefers-reduced-motion` fallback).
+
 ---
 
 ## Workflow Execution
@@ -126,5 +136,6 @@ Load these files selectively as needed:
 - `references/03-heuristics-and-rules.md` — Design Rule Taxonomy (Authority vs Generality), Dix's 3×5 Usability Principles, Nielsen's 10 Usability Heuristics, Shneiderman's 8 Golden Rules.
 - `references/04-visual-forms-nav-dataviz.md` — 5 Visual Design Principles, 8 Gestalt Principles, Form & Input Design (Masks, Labels, Validation, Tab Order, Mobile), Navigation Models & 5 Menu Icons, Data Visualization Chart Selection & Accessibility.
 - `references/05-evaluation-and-testing.md` — DECIDE Framework, Controlled/Natural/Expert Evaluation Types, Questionnaire Dos & Don'ts, SUS/PSSUQ/SUMI Comparison & Scoring, Usability Testing vs Experiments, Between/Within/Counterbalanced Design.
+- `references/06-ui-motion-and-animation.md` — 12 Animation Principles for UI Design, Exact Timing & Easing Parameters, Spring vs. Keyframe Rules, Priority Pyramid, and Developer Motion Handoff Spec.
 - `assets/ui-review-checklist.md` — Structured HCI UI Design & Heuristic Audit Checklist.
 - `assets/sus-evaluation-template.md` — Ready-to-use Usability Testing Protocol & SUS Scoring Template.

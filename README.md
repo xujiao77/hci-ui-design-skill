@@ -9,7 +9,7 @@
 
 An evidence-based **Human-Computer Interaction (HCI) UI/UX Design, Heuristic Audit, and Usability Testing** Agent Skill packaged for **Claude Code**, **OpenAI Codex**, and any [Agent Skills](https://agentskills.io)-compliant coding agent.
 
-Distilled from a complete 9-chapter HCI curriculum—covering cognitive psychology, emotional & ethical interaction, conceptual models, usability principles, Nielsen's 10 Heuristics, Shneiderman's 8 Golden Rules, Gestalt visual layout, forms/navigation/data visualization craft, and DECIDE/SUS usability evaluation—using **progressive disclosure** so agents stay fast and context-efficient.
+Distilled from a complete 9-chapter HCI curriculum plus the **12 Principles of Animation for UI Design**—covering cognitive psychology, emotional & ethical interaction, conceptual models, usability principles, Nielsen's 10 Heuristics, Shneiderman's 8 Golden Rules, Gestalt visual layout, forms/navigation/data visualization craft, motion timing/easing/handoff standards, and DECIDE/SUS usability evaluation—using **progressive disclosure** so agents stay fast and context-efficient.
 
 ---
 
@@ -18,6 +18,7 @@ Distilled from a complete 9-chapter HCI curriculum—covering cognitive psycholo
 - **Design Mode**: Build Web, Mobile, MiniProgram, or Desktop UIs grounded in conceptual models, Miller's Law (`7 ± 2`), Norman's Gulfs, visual hierarchy, and Gestalt principles.
 - **Audit Mode**: Run severity-rated heuristic reviews (`Critical` / `Major` / `Minor` / `Enhancement`) citing exact HCI principles with actionable UI/code fixes.
 - **Component Craft Mode**: Enforce best practices for **Forms** (persistent/floating labels, input masks, inline validation, Tab order, touch targets), **Navigation** (Object/Task/Workflow IA, 5 standard menu icons), **Error Copy** (Shneiderman & Dignity rules), and **Data Visualization** (chart selection matrix + grayscale/color-blind accessibility).
+- **Motion & Animation Mode**: Apply the **12 UI Animation Principles** with concrete parameters (timing bands `100–200ms` / `200–400ms`, easing rules `enter=ease-out / exit=ease-in / move=ease-in-out`, spring physics vs. keyframes, stagger `30–70ms` capped `<= 500ms`, overshoot `5%–15%`), priority pyramid, and 4-part developer handoff specs.
 - **Evaluation Mode**: Plan **DECIDE** usability studies, draft realistic goal-oriented user tasks (no leading click steps), write unbiased questionnaires, and score **SUS** (`0–100`, Grade A–F).
 
 ---
@@ -39,7 +40,8 @@ hci-ui-design-skill/
 │       │   ├── 02-conceptual-and-process.md
 │       │   ├── 03-heuristics-and-rules.md
 │       │   ├── 04-visual-forms-nav-dataviz.md
-│       │   └── 05-evaluation-and-testing.md
+│       │   ├── 05-evaluation-and-testing.md
+│       │   └── 06-ui-motion-and-animation.md
 │       └── assets/                      # Reusable audit & SUS templates
 │           ├── ui-review-checklist.md
 │           └── sus-evaluation-template.md
@@ -107,6 +109,7 @@ cd hci-ui-design-skill
 - **Design a UI**: *"Use `hci-ui-design` (or `$hci-ui-design` in Codex) to design a responsive checkout form with input masks, logical Tab order, inline validation, and clear closure."*
 - **Heuristic Audit**: *"Review `src/pages/Dashboard.tsx` using the HCI heuristic checklist and list Critical/Major usability issues with exact code fixes."*
 - **Fix Error Copy & Accessibility**: *"Rewrite all error messages in this flow following Shneiderman's guidelines, and make our analytics bar charts grayscale-accessible."*
+- **Specify UI Motion & Dev Handoff**: *"Add restrained micro-interactions to this modal and card list using the 12 UI animation principles, and output the 4-part developer motion handoff spec (duration, easing/spring, delay, start/end values)."*
 - **Plan Usability Testing**: *"Create a DECIDE usability testing protocol with 4 goal-oriented user tasks and a SUS scoring sheet for our mobile banking prototype."*
 
 ---

@@ -1,7 +1,7 @@
 interface:
   display_name: "HCI UI Design & Usability"
-  short_description: "Evidence-based HCI UI/UX design rules, heuristic audits, forms/nav/dataviz, and SUS evaluation."
-  default_prompt: "Use $hci-ui-design to design, review, or improve this user interface using HCI principles, heuristics, Gestalt visual rules, and usability best practices."
+  short_description: "HCI UI/UX rules, heuristic audits, forms/nav/dataviz, 12 UI motion principles, and SUS testing."
+  default_prompt: "Use $hci-ui-design to design, animate, review, or improve this user interface using HCI principles, heuristics, Gestalt visual rules, 12 UI animation parameters, and usability best practices."
 
 policy:
   allow_implicit_invocation: true

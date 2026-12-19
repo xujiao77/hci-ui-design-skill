@@ -46,6 +46,12 @@ Use this checklist to audit any Web, Mobile, MiniProgram, or Desktop interface b
 - [ ] **Visceral / Behavioral / Reflective**: Polished first impression, effortless flow, and trustworthy tone.
 - [ ] **Zero Dark Patterns**: No deceptive urgency, hidden opt-outs, confirm-shaming, or intrusive/patronizing gimmicks.
 
+## Section 6: UI Motion, Micro-Interactions & Dev Handoff
+- [ ] **Timing & Easing**: Controls respond in `100–200ms`, panels/modals in `200–400ms`, never sluggish `> 700ms`; Enter=`ease-out`, Exit=`ease-in`, Move=`ease-in-out` (or natural spring physics for gestures).
+- [ ] **Anticipation & Staging**: Pre-action cues (button press `95%`, long-press lift, swipe reveal), dimmed modal backdrop, shared-element origin clarity, and focal-area toasts.
+- [ ] **Restrained Stagger & Overshoot**: Elastic overshoot stays within `5%–15%`; staggered list items offset by `30–70ms` and finish in `<= 500ms` total; secondary actions never overshadow primary feedback.
+- [ ] **Solid Drawing & Handoff**: Zero dropped frames, flicker, or layer pass-through; spec defines Duration, Easing/Spring params, Delay, and Start/End values (plus `prefers-reduced-motion` support).
+
 ---
 
 ## Audit Findings Table Template
