@@ -57,25 +57,23 @@ hci-ui-design-skill/
 
 ## Installation
 
-> Replace `<your-username>` with your GitHub username after publishing this repository.
-
 ### Option 1: Universal CLI (`npx skills`) — Works for Claude Code, Codex & more
 
 ```bash
-npx skills add <your-username>/hci-ui-design-skill
+npx skills add xujiao77/hci-ui-design-skill
 ```
 
 ### Option 2: Install for Claude Code
 
 **Via Claude Code Plugin Marketplace (recommended):**
 ```text
-/plugin marketplace add <your-username>/hci-ui-design-skill
+/plugin marketplace add xujiao77/hci-ui-design-skill
 /plugin install hci-ui-design@hci-ui-design-marketplace
 ```
 
 **Or via install script / manual copy:**
 ```bash
-git clone https://github.com/<your-username>/hci-ui-design-skill.git
+git clone https://github.com/xujiao77/hci-ui-design-skill.git
 cd hci-ui-design-skill
 # macOS / Linux (global: ~/.claude/skills/hci-ui-design)
 ./scripts/install.sh --target claude --scope global
@@ -87,7 +85,7 @@ cd hci-ui-design-skill
 
 **Via install script (macOS / Linux):**
 ```bash
-git clone https://github.com/<your-username>/hci-ui-design-skill.git
+git clone https://github.com/xujiao77/hci-ui-design-skill.git
 cd hci-ui-design-skill
 # Global (~/.codex/skills/hci-ui-design)
 ./scripts/install.sh --target codex --scope global
@@ -97,7 +95,7 @@ cd hci-ui-design-skill
 
 **Windows (PowerShell) — install for both Claude Code and Codex at once:**
 ```powershell
-git clone https://github.com/<your-username>/hci-ui-design-skill.git
+git clone https://github.com/xujiao77/hci-ui-design-skill.git
 cd hci-ui-design-skill
 .\scripts\install.ps1 -Target all -Scope global
 ```

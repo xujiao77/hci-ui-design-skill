@@ -13,7 +13,7 @@ compatibility: >
   Pure markdown knowledge & workflow skill; no external runtime dependencies required.
 metadata:
   version: "1.0.0"
-  author: "HCI Courseware Distillation"
+  author: "xujiao77"
   domain: "hci-ui-ux"
   standard: "agentskills-v1"
 ---

@@ -24,25 +24,23 @@
 
 ## 安装指南
 
-> 发布到 GitHub 后，请将下方命令中的 `<your-username>` 替换为你的 GitHub 用户名。
-
 ### 方式一：通用一行命令（`npx skills`，同时支持 Claude Code / Codex 等）
 
 ```bash
-npx skills add <your-username>/hci-ui-design-skill
+npx skills add xujiao77/hci-ui-design-skill
 ```
 
 ### 方式二：Claude Code 安装方式
 
 **通过 Claude Code 插件市场直接安装（推荐）：**
 ```text
-/plugin marketplace add <your-username>/hci-ui-design-skill
+/plugin marketplace add xujiao77/hci-ui-design-skill
 /plugin install hci-ui-design@hci-ui-design-marketplace
 ```
 
 **或克隆后使用脚本安装：**
 ```bash
-git clone https://github.com/<your-username>/hci-ui-design-skill.git
+git clone https://github.com/xujiao77/hci-ui-design-skill.git
 cd hci-ui-design-skill
 # macOS / Linux（全局安装至 ~/.claude/skills/hci-ui-design）
 ./scripts/install.sh --target claude --scope global
@@ -53,7 +51,7 @@ cd hci-ui-design-skill
 ### 方式三：OpenAI Codex 安装方式
 
 ```bash
-git clone https://github.com/<your-username>/hci-ui-design-skill.git
+git clone https://github.com/xujiao77/hci-ui-design-skill.git
 cd hci-ui-design-skill
 # macOS / Linux（全局安装至 ~/.codex/skills/hci-ui-design）
 ./scripts/install.sh --target codex --scope global
@@ -63,7 +61,7 @@ cd hci-ui-design-skill
 
 **Windows（PowerShell）一键同时安装到 Claude Code 和 Codex：**
 ```powershell
-git clone https://github.com/<your-username>/hci-ui-design-skill.git
+git clone https://github.com/xujiao77/hci-ui-design-skill.git
 cd hci-ui-design-skill
 .\scripts\install.ps1 -Target all -Scope global
 ```
