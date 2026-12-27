@@ -8,7 +8,7 @@
     .\scripts\install.ps1 -Target codex -Scope project -ProjectDir "D:\my-app"
 #>
 param(
-    [ValidateSet("claude", "codex", "all")]
+    [ValidateSet("claude", "codex", "antigravity", "all")]
     [string]$Target = "all",
 
     [ValidateSet("global", "project")]
@@ -57,4 +57,13 @@ if ($Target -eq "codex" -or $Target -eq "all") {
     Copy-SkillTo -Destination $dest
 }
 
-Write-Host "Done! Open a new session in Claude Code or OpenAI Codex to use $SkillName." -ForegroundColor Cyan
+if ($Target -eq "antigravity" -or $Target -eq "all") {
+    $dest = if ($Scope -eq "global") {
+        Join-Path $HOME ".gemini\config\skills\$SkillName"
+    } else {
+        Join-Path $ProjectDir ".agents\skills\$SkillName"
+    }
+    Copy-SkillTo -Destination $dest
+}
+
+Write-Host "Done! Open a new session in Claude Code, OpenAI Codex, or Antigravity to use $SkillName." -ForegroundColor Cyan

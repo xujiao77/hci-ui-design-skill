@@ -9,7 +9,7 @@
 
 An evidence-based **Human-Computer Interaction (HCI) UI/UX Design, Heuristic Audit, and Usability Testing** Agent Skill packaged for **Claude Code**, **OpenAI Codex**, and any [Agent Skills](https://agentskills.io)-compliant coding agent.
 
-Distilled from a complete 9-chapter HCI curriculum plus the **12 Principles of Animation for UI Design**—covering cognitive psychology, emotional & ethical interaction, conceptual models, usability principles, Nielsen's 10 Heuristics, Shneiderman's 8 Golden Rules, Gestalt visual layout, forms/navigation/data visualization craft, motion timing/easing/handoff standards, and DECIDE/SUS usability evaluation—using **progressive disclosure** so agents stay fast and context-efficient.
+Distilled from a complete 9-chapter HCI curriculum, the **12 Principles of Animation for UI Design**, and **10 Pragmatic UI Decluttering & Layout Stability Rules**—covering cognitive psychology, emotional & ethical interaction, conceptual models, usability principles, Nielsen's 10 Heuristics, Shneiderman's 8 Golden Rules, Gestalt visual layout, forms/navigation/data visualization craft, motion timing/easing/handoff standards, pragmatic UI polish (cut clutter, clear action copy, reserved layout space, mature patterns), and DECIDE/SUS usability evaluation—using **progressive disclosure** so agents stay fast and context-efficient.
 
 ---
 
@@ -17,7 +17,7 @@ Distilled from a complete 9-chapter HCI curriculum plus the **12 Principles of A
 
 - **Design Mode**: Build Web, Mobile, MiniProgram, or Desktop UIs grounded in conceptual models, Miller's Law (`7 ± 2`), Norman's Gulfs, visual hierarchy, and Gestalt principles.
 - **Audit Mode**: Run severity-rated heuristic reviews (`Critical` / `Major` / `Minor` / `Enhancement`) citing exact HCI principles with actionable UI/code fixes.
-- **Component Craft Mode**: Enforce best practices for **Forms** (persistent/floating labels, input masks, inline validation, Tab order, touch targets), **Navigation** (Object/Task/Workflow IA, 5 standard menu icons), **Error Copy** (Shneiderman & Dignity rules), and **Data Visualization** (chart selection matrix + grayscale/color-blind accessibility).
+- **Component Craft Mode**: Enforce best practices for **Forms** (persistent/floating labels, input masks, inline validation, Tab order, touch targets), **Navigation** (Object/Task/Workflow IA, 5 standard menu icons), **Error Copy** (Shneiderman & Dignity rules), **Data Visualization** (chart selection matrix + grayscale/color-blind accessibility), and **10 Pragmatic UI Decluttering Rules** (no decorative list borders, no redundant copy, no nested modals, outcome-clear buttons, exception-only highlights, full-row targets, zero-CLS reserved image space, unified layout-matched skeletons).
 - **Motion & Animation Mode**: Apply the **12 UI Animation Principles** with concrete parameters (timing bands `100–200ms` / `200–400ms`, easing rules `enter=ease-out / exit=ease-in / move=ease-in-out`, spring physics vs. keyframes, stagger `30–70ms` capped `<= 500ms`, overshoot `5%–15%`), priority pyramid, and 4-part developer handoff specs.
 - **Evaluation Mode**: Plan **DECIDE** usability studies, draft realistic goal-oriented user tasks (no leading click steps), write unbiased questionnaires, and score **SUS** (`0–100`, Grade A–F).
 

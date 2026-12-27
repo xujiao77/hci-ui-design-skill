@@ -52,6 +52,18 @@ Use this checklist to audit any Web, Mobile, MiniProgram, or Desktop interface b
 - [ ] **Restrained Stagger & Overshoot**: Elastic overshoot stays within `5%–15%`; staggered list items offset by `30–70ms` and finish in `<= 500ms` total; secondary actions never overshadow primary feedback.
 - [ ] **Solid Drawing & Handoff**: Zero dropped frames, flicker, or layer pass-through; spec defines Duration, Easing/Spring params, Delay, and Start/End values (plus `prefers-reduced-motion` support).
 
+## Section 7: Pragmatic Decluttering, Stability & Ergonomics (10-Point Polish)
+- [ ] **No Decorative Left Borders**: Purely ornamental colored left borders on list items/cards removed.
+- [ ] **No Redundant Copy**: Explanatory text that repeats field labels or button names removed.
+- [ ] **No Nested Modals**: Zero modal-inside-modal flows.
+- [ ] **Outcome-Clear Buttons**: Plain-language verb+object labels (e.g., `"Save Changes"`, `"Delete Project"`) instead of vague `"Submit"` / `"Confirm"`.
+- [ ] **Task-Focused Page**: Modules/widgets unrelated to the current workflow removed.
+- [ ] **Exception-Only Highlights**: Prominent colored badges reserved strictly for abnormal/actionable states; normal states stay quiet.
+- [ ] **Zero Image Layout Shift**: Explicit space/`aspect-ratio` reserved for images so buttons never jump while loading.
+- [ ] **Full-Row Click Target**: Single-action list rows are clickable across the entire row.
+- [ ] **Mature Product Patterns**: Layout and interaction align with established app conventions instead of unfamiliar invented patterns.
+- [ ] **Layout-Matched Skeleton**: One unified skeleton screen per page matching final loaded content structure.
+
 ---
 
 ## Audit Findings Table Template

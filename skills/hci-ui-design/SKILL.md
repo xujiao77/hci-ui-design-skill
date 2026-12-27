@@ -14,7 +14,7 @@ compatibility: >
   Compatible with Claude Code, OpenAI Codex, and any Agent Skills-compliant coding agent.
   Pure markdown knowledge & workflow skill; no external runtime dependencies required.
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "xujiao77"
   domain: "hci-ui-ux"
   standard: "agentskills-v1"
@@ -96,6 +96,19 @@ Apply these non-negotiable rules in every UI design or code generation task:
 - **Priority Pyramid**: Start with *Easing + Timing* -> *Anticipation + Staging* (dimmed backdrop, shared-element origin, focal-area toast) -> *Stagger/Overlap* -> apply remaining principles (Arcs, Secondary Action, Exaggeration, Appeal) only where purposeful.
 - **Developer Motion Handoff**: Always specify **Duration**, **Easing curve or Spring params**, **Delay/Stagger**, and **Start/End property values** (plus real-device check & `prefers-reduced-motion` fallback).
 
+### 7. Ten Pragmatic UI Decluttering & Stability Rules (Always Enforce)
+*Core principle: Cut clutter, write clearly, reserve layout space, and follow mature conventions.*
+1. **Cut decorative list borders**: Delete purely decorative colored left borders on list items/cards with no functional meaning.
+2. **Cut redundant copy**: Delete helper text that merely repeats the field label or button name.
+3. **No nested modals**: Never open a modal inside another modal—use inline steps, drawers, or route transitions instead.
+4. **Action-specific button copy**: Avoid vague `"Submit"` / `"Confirm"`; write plain-language verb+object labels (e.g., `"Save Changes"`, `"Delete Project"`).
+5. **Focus the screen**: Remove modules and widgets unrelated to the user's current task.
+6. **Signal exceptions only**: Reserve vivid colored tags/badges strictly for abnormal or actionable states; keep normal states visually quiet.
+7. **Reserve image space upfront**: Give images explicit dimensions/`aspect-ratio` so loading never causes layout shifts or button jumping.
+8. **Full-row hit targets**: When a list row has only one primary action, make the entire row clickable/tappable.
+9. **Benchmark mature products**: Follow proven layout and interaction conventions of established apps rather than inventing unfamiliar controls.
+10. **One layout-matched skeleton per page**: Use a single unified skeleton screen whose geometry mirrors the loaded content to prevent loading jumps.
+
 ---
 
 ## Workflow Execution
@@ -134,7 +147,7 @@ Load these files selectively as needed:
 - `references/01-cognitive-and-emotional.md` — Usability/UX goals, Attention/Perception/Memory, Miller's Law, 4 Cognitive Paradigms, Norman's 7 Stages & Gulfs, Expressive UI, Shneiderman's Error Copy rules, PET, Gamification, Dark Patterns, Anthropomorphism, Norman's 3 Emotional Levels.
 - `references/02-conceptual-and-process.md` — Double Diamond, Problem vs Design Space, Conceptual Models (Design/User/System Image), Interface Metaphors, 4 Interaction Types, Interface Types (CLI/GUI/WIMP/Web/Mobile/NUI), People-Centered Design, Requirements, Personas, Scenarios, Use Cases, HTA, Prototyping Fidelity & Wireframing.
 - `references/03-heuristics-and-rules.md` — Design Rule Taxonomy (Authority vs Generality), Dix's 3×5 Usability Principles, Nielsen's 10 Usability Heuristics, Shneiderman's 8 Golden Rules.
-- `references/04-visual-forms-nav-dataviz.md` — 5 Visual Design Principles, 8 Gestalt Principles, Form & Input Design (Masks, Labels, Validation, Tab Order, Mobile), Navigation Models & 5 Menu Icons, Data Visualization Chart Selection & Accessibility.
+- `references/04-visual-forms-nav-dataviz.md` — 5 Visual Design Principles, 8 Gestalt Principles, Form & Input Design (Masks, Labels, Validation, Tab Order, Mobile), Navigation Models & 5 Menu Icons, Data Visualization Chart Selection & Accessibility, and 10 Pragmatic UI Decluttering & Layout Stability Rules.
 - `references/05-evaluation-and-testing.md` — DECIDE Framework, Controlled/Natural/Expert Evaluation Types, Questionnaire Dos & Don'ts, SUS/PSSUQ/SUMI Comparison & Scoring, Usability Testing vs Experiments, Between/Within/Counterbalanced Design.
 - `references/06-ui-motion-and-animation.md` — 12 Animation Principles for UI Design, Exact Timing & Easing Parameters, Spring vs. Keyframe Rules, Priority Pyramid, and Developer Motion Handoff Spec.
 - `assets/ui-review-checklist.md` — Structured HCI UI Design & Heuristic Audit Checklist.

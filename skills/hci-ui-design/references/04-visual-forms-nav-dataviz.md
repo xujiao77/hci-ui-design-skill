@@ -109,3 +109,20 @@ Use each icon strictly for its recognized convention:
 3. **Explicit Labels & Units**: Always include clear axis titles, units (e.g., `Revenue (USD)`, `Monthly Sales (2024)`), and direct value labels (`$200K`) so users never squint or guess.
 4. **No Rotated Text or Overcrowding**: Keep X-axis labels horizontal (switch to a horizontal bar chart if category labels are long); avoid stacking too many shapes, series, and noisy annotations in one chart.
 5. **Accessible Beyond Color (Grayscale Test)**: Never distinguish chart series by color shade alone—check in grayscale and pair colors with **patterns/hatching/textures**, distinct point shapes, and direct data labels so color-blind users perceive every series accurately.
+
+---
+
+## 6. Ten Pragmatic UI Decluttering & Layout Stability Rules
+
+> **Core Philosophy**: *Cut clutter, write clearly, reserve layout space, and benchmark mature products* (**删冗余、写清楚、留空间、对标成熟产品**) — keep interfaces focused, predictable, and effortless to operate.
+
+1. **Remove Purely Decorative Left Color Borders on Lists/Cards**: Strip out colored accent bars along list edges that encode no real status or grouping—non-functional visual ornaments add noise and clutter.
+2. **Delete Redundant Helper Copy**: Never add subtitle/caption text that merely repeats the field label or button name. If a label or button already explains its purpose, extra explanation only wastes space and slows scanning.
+3. **Never Nest Modals Inside Modals**: Opening a second modal on top of an existing modal disorients users and breaks spatial mental models. Replace nested dialogs with inline confirmation states, multi-step flows inside one dialog, drawers, or dedicated pages.
+4. **Use Concrete, Outcome-Driven Action Copy**: Speak plain human language—replace vague `"Submit"` / `"Confirm"` buttons with specific **verb + object** labels (e.g., `"Save Changes"`, `"Delete Project"`, `"Publish Post"`) so users know the exact result before clicking.
+5. **Cut Modules Unrelated to the Current Task**: Audit the entire screen and remove secondary widgets, banners, or tangential info that distract from the user's primary workflow.
+6. **Reserve Prominent Colored Badges Strictly for Abnormal / Actionable States**: Do not decorate healthy/normal items with bright pills or highlight colors. Keep normal states visually quiet so genuine warnings, errors, or pending actions immediately stand out.
+7. **Reserve Image & Media Space Upfront (Zero Layout Shift)**: Always define explicit container dimensions or `aspect-ratio` for images and async media so loading never pushes buttons or text around (preventing CLS and accidental mis-taps).
+8. **Make the Entire Row Clickable for Single-Action Lists**: When each list row has only one primary action (e.g., opening a detail view or selecting an item), bind the tap/click target to the whole row rather than a tiny trailing icon or text link.
+9. **Benchmark Mature Apps Before Inventing Patterns**: Check how widely adopted, proven products lay out and handle the same feature—reuse familiar interaction conventions instead of inventing novel patterns users must relearn.
+10. **Use One Unified Skeleton Screen Matching Final Layout**: Keep a single consistent skeleton loading structure per page whose block geometry mirrors the loaded content—eliminating jarring visual jumps between loading and loaded states.

@@ -6,7 +6,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 SRC_DIR="${REPO_ROOT}/skills/${SKILL_NAME}"
 
-TARGET="all"    # claude | codex | all
+TARGET="all"    # claude | codex | antigravity | all
 SCOPE="global"  # global | project
 PROJECT_DIR="$(pwd)"
 
@@ -15,10 +15,10 @@ usage() {
 Install ${SKILL_NAME} skill for Claude Code and/or OpenAI Codex.
 
 Usage:
-  ./scripts/install.sh [--target claude|codex|all] [--scope global|project] [--project-dir PATH]
+  ./scripts/install.sh [--target claude|codex|antigravity|all] [--scope global|project] [--project-dir PATH]
 
 Options:
-  --target       Target agent: claude, codex, or all (default: all)
+  --target       Target agent: claude, codex, antigravity, or all (default: all)
   --scope        Install globally (~/.claude, ~/.codex) or in a project (.claude, .agents) (default: global)
   --project-dir  Target project directory when --scope project is used (default: current directory)
   -h, --help     Show this help message
@@ -64,4 +64,12 @@ if [[ "${TARGET}" == "codex" || "${TARGET}" == "all" ]]; then
   fi
 fi
 
-echo "Done! Restart or start a new session in Claude Code / Codex to use ${SKILL_NAME}."
+if [[ "${TARGET}" == "antigravity" || "${TARGET}" == "all" ]]; then
+  if [[ "${SCOPE}" == "global" ]]; then
+    install_to "${HOME}/.gemini/config/skills/${SKILL_NAME}"
+  else
+    install_to "${PROJECT_DIR}/.agents/skills/${SKILL_NAME}"
+  fi
+fi
+
+echo "Done! Restart or start a new session in Claude Code / Codex / Antigravity to use ${SKILL_NAME}."
